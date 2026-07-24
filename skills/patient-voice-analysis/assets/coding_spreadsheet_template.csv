@@ -1,0 +1,2 @@
+testimonial_id,speaker_type,quote_or_excerpt,topic,code,label,coder_initials,coding_date,notes
+T01,patient|caregiver,<paste the relevant sentence>,symptoms|daily_life_impacts|treatment_experiences|unmet_needs|treatment_preferences,"<code from codebook, e.g. SYM_PAIN>",<code label>,,,

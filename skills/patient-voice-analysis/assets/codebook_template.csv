@@ -1,0 +1,33 @@
+topic,code,label,definition
+symptoms,SYM_WEAKNESS,Muscle weakness / loss of strength,Muscle weakness / loss of strength
+symptoms,SYM_FATIGUE,Fatigue / low energy,Fatigue / low energy
+symptoms,SYM_PAIN,Pain / cramping,Pain / cramping
+symptoms,SYM_MOBILITY,Mobility loss / falls,Mobility loss / falls
+symptoms,SYM_SWALLOW,Swallowing / feeding difficulty,Swallowing / feeding difficulty
+symptoms,SYM_BREATH,Breathing / respiratory problems,Breathing / respiratory problems
+symptoms,SYM_SPEECH,Speech / communication difficulty,Speech / communication difficulty
+symptoms,SYM_OTHER,Other symptom,Other symptom
+daily_life_impacts,IMP_ADL,Daily activities / self-care / independence,Daily activities / self-care / independence
+daily_life_impacts,IMP_WORK,Work / school / income,Work / school / income
+daily_life_impacts,IMP_SOCIAL,Social isolation / relationships,Social isolation / relationships
+daily_life_impacts,IMP_MENTAL,Mental / emotional health,Mental / emotional health
+daily_life_impacts,IMP_FAMILY,Caregiver / family burden,Caregiver / family burden
+daily_life_impacts,IMP_SLEEP,Sleep disruption,Sleep disruption
+daily_life_impacts,IMP_FINANCE,Financial / out-of-pocket cost,Financial / out-of-pocket cost
+treatment_experiences,TXE_NONE,No approved / effective treatment available,No approved / effective treatment available
+treatment_experiences,TXE_SIDEFX,Side effects / tolerability problems,Side effects / tolerability problems
+treatment_experiences,TXE_ACCESS,"Access barriers (travel, insurance, specialist)","Access barriers (travel, insurance, specialist)"
+treatment_experiences,TXE_SUPPORTIVE,"Supportive / symptomatic care (PT, OT, devices)","Supportive / symptomatic care (PT, OT, devices)"
+treatment_experiences,TXE_TRIAL,Clinical-trial experience,Clinical-trial experience
+treatment_experiences,TXE_DIAGNOSIS,Diagnostic delay / odyssey,Diagnostic delay / odyssey
+unmet_needs,NEED_DISEASEMOD,Disease-modifying / progression-slowing therapy,Disease-modifying / progression-slowing therapy
+unmet_needs,NEED_SYMPTOM,Better symptom relief,Better symptom relief
+unmet_needs,NEED_ACCESS,Access / affordability / earlier diagnosis,Access / affordability / earlier diagnosis
+unmet_needs,NEED_SUPPORT,Psychosocial / caregiver support,Psychosocial / caregiver support
+unmet_needs,NEED_EVIDENCE,Evidence-based options,Evidence-based options
+treatment_preferences,PREF_SLOW,Values slowing progression,Values slowing progression
+treatment_preferences,PREF_FUNCTION,Values maintaining function / independence,Values maintaining function / independence
+treatment_preferences,PREF_SYMPTOM,Values symptom / pain relief,Values symptom / pain relief
+treatment_preferences,PREF_ORAL_HOME,Prefers oral / at-home administration,Prefers oral / at-home administration
+treatment_preferences,PREF_RISK_TOLERANT,Willing to accept risk / side effects / experimental,Willing to accept risk / side effects / experimental
+treatment_preferences,PREF_TRIAL_WILLING,Willing to join a trial,Willing to join a trial

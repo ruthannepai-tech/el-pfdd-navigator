@@ -1,0 +1,80 @@
+{
+  "agent": "EL_PFDD_NAVIGATOR",
+  "skills": {
+    "elpfdd-demo": {
+      "kernel.py": 11782,
+      "SKILL.md": 4464
+    },
+    "elpfdd-readiness": {
+      "kernel.py": 17620,
+      "SKILL.md": 9986
+    },
+    "elpfdd-loi-drafter": {
+      "kernel.py": 9666,
+      "SKILL.md": 7991,
+      "assets/templates/liaison_emails.json": 2136,
+      "assets/templates/loi_template.md": 3372,
+      "assets/worked_example/elpfdd_project_profile.json": 3578,
+      "assets/worked_example/elpfdd_liaison_followup_templates_MDS.md": 3173,
+      "assets/worked_example/README.md": 1472,
+      "assets/worked_example/elpfdd_loi_submission_checklist_MDS.md": 1473,
+      "assets/worked_example/elpfdd_loi_draft_MDS.md": 4453
+    },
+    "elpfdd-plan-budget": {
+      "kernel.py": 23843,
+      "SKILL.md": 8864
+    },
+    "elpfdd-funding-industry": {
+      "kernel.py": 25046,
+      "SKILL.md": 10369,
+      "examples/elpfdd_project_profile.json": 2908,
+      "examples/mds_independence_policy_SYNTHETIC.md": 2666,
+      "examples/README.md": 1399,
+      "examples/mds_funding_playbook_SYNTHETIC.md": 4858,
+      "examples/mds_prospect_map_SYNTHETIC.csv": 2558,
+      "examples/run_mds_example.py": 2547,
+      "assets/sponsorship_liaison_playbook.md": 1469,
+      "assets/independence_policy_template.md": 2624,
+      "assets/outreach_templates.md": 3125
+    },
+    "elpfdd-meeting-design": {
+      "kernel.py": 18145,
+      "SKILL.md": 9313,
+      "examples/elpfdd_project_profile.json": 9510,
+      "examples/README.md": 1218,
+      "examples/mds_polling_questions.csv": 2792,
+      "examples/mds_meeting_design_kit.md": 9343
+    },
+    "elpfdd-speaker-support": {
+      "kernel.py": 20336,
+      "SKILL.md": 8795,
+      "assets/accessibility_planning_checklist.md": 1634,
+      "assets/representation_matrix_template.csv": 689
+    },
+    "patient-voice-analysis": {
+      "kernel.py": 9542,
+      "SKILL.md": 7123,
+      "assets/coding_spreadsheet_template.csv": 285,
+      "assets/thematic_analysis_guide.md": 2921,
+      "assets/codebook_template.csv": 2996,
+      "assets/worked_example/poll_crosstab_route_by_role_SYNTHETIC.csv": 119,
+      "assets/worked_example/elpfdd_project_profile.json": 2155,
+      "assets/worked_example/poll_freq_daily_impact_severity_1to5_SYNTHETIC.csv": 87,
+      "assets/worked_example/poll_freq_route_of_administration_preference_SYNTHETIC.csv": 125,
+      "assets/worked_example/patient_voice_report_SYNTHETIC.md": 2586,
+      "assets/worked_example/poll_freq_willing_to_join_trial_SYNTHETIC.csv": 72,
+      "assets/worked_example/poll_freq_most_burdensome_symptom_SYNTHETIC.csv": 164,
+      "assets/worked_example/meridian_livepoll_SYNTHETIC.csv": 4609,
+      "assets/worked_example/meridian_testimonials_SYNTHETIC.csv": 4161,
+      "assets/worked_example/poll_freq_top_treatment_priority_SYNTHETIC.csv": 141,
+      "assets/worked_example/coded_testimonials_SYNTHETIC.csv": 16591,
+      "assets/worked_example/theme_frequency_SYNTHETIC.csv": 1878
+    },
+    "voice-of-the-patient-report": {
+      "kernel.py": 15933,
+      "SKILL.md": 7277,
+      "examples/README.md": 725,
+      "examples/run_mds_example.py": 3785
+    }
+  }
+}

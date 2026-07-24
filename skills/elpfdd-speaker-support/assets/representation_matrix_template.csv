@@ -1,0 +1,4 @@
+# Speaker representation matrix TEMPLATE — fill with YOUR community. Aim to cover every category of every axis at least once.
+# A planning target, not a quota. Protect consent (only list people who agreed). The meeting is NOT FDA-endorsed. See SESSION_LEDGER.md.
+speaker,voice_type,age_band,subtype,severity,topic,access_equity,status,consent
+,Caregiver / parent | Adolescent patient | Adult patient | Sibling / family,Infant/toddler | Child | Adolescent | Adult,<your disease subtypes>,Ambulatory | Assisted mobility | Non-ambulatory,Topic 1 (symptoms) | Topic 2 (treatment),Rural | Urban | Suburban | Language | Under-represented,Prospect | Invited | Confirmed,Not yet | Pending | Yes

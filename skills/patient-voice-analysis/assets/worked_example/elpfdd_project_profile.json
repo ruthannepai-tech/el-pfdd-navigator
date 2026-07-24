@@ -1,0 +1,68 @@
+{
+  "org": {
+    "name": "Meridian Alliance",
+    "disease": "Meridian Syndrome (MDS) \u2014 FICTIONAL, synthetic",
+    "coalition_partners": [
+      "MDS Family Foundation (fictional)"
+    ],
+    "maturity": "early-growth"
+  },
+  "lifecycle_stage": "data_collection",
+  "loi": {
+    "status": "submitted",
+    "submitted_date": null,
+    "fda_liaison": null,
+    "meeting_date_target": null
+  },
+  "meeting": {
+    "format": "hybrid",
+    "topics": [
+      "most significant symptoms & daily-life impacts",
+      "treatment approaches & preferences"
+    ],
+    "moderator": null,
+    "polling_questions": []
+  },
+  "budget": {
+    "tier": null,
+    "total_estimate": null,
+    "sponsors": [],
+    "sponsorship_liaison": null
+  },
+  "data": {
+    "survey": null,
+    "transcript": null,
+    "polls": "wx/out/poll_freq_*_SYNTHETIC.csv",
+    "docket_comments": null,
+    "testimonials": "wx/out/coded_testimonials_SYNTHETIC.csv"
+  },
+  "outputs": {
+    "vop_report": null,
+    "docket_submission": null,
+    "publication": null,
+    "patient_voice_analysis": {
+      "coded_dataset": "coded_testimonials_SYNTHETIC.csv",
+      "theme_frequency": "theme_frequency_SYNTHETIC.csv",
+      "polling_stats": [
+        "poll_freq_most_burdensome_symptom_SYNTHETIC.csv",
+        "poll_freq_top_treatment_priority_SYNTHETIC.csv",
+        "poll_freq_route_of_administration_preference_SYNTHETIC.csv",
+        "poll_freq_willing_to_join_trial_SYNTHETIC.csv",
+        "poll_crosstab_route_by_role_SYNTHETIC.csv"
+      ],
+      "figures": [
+        "patient_voice_synthesis_SYNTHETIC.png"
+      ],
+      "review_status": "REVIEWED by synthetic reviewer (illustrative)",
+      "provenance": "AI-assisted coding via host.llm; SYNTHETIC data; not validated"
+    }
+  },
+  "assumptions": [
+    "Worked example uses SYNTHETIC Meridian Syndrome data \u2014 not real patient data.",
+    "Codebook is the default disease-agnostic template, unedited for this example."
+  ],
+  "open_items": [
+    "Human review of AI-coded themes is illustrative here; a real run requires a qualified reviewer.",
+    "Polling frequencies are descriptive only; convenience sample, not powered."
+  ]
+}

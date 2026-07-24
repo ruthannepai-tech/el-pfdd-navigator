@@ -1,0 +1,72 @@
+{
+  "org": {
+    "name": "Meridian Alliance",
+    "disease": "Meridian Syndrome (MDS) \u2014 FICTIONAL, synthetic",
+    "coalition_partners": [
+      "MDS Family Foundation (fictional)"
+    ],
+    "maturity": "early-growth"
+  },
+  "meeting": {
+    "format": "hybrid",
+    "topics": [
+      "most significant symptoms & daily-life impacts",
+      "treatment approaches & preferences"
+    ]
+  },
+  "budget": {
+    "tier": "comprehensive",
+    "total_estimate": [
+      39000,
+      111000
+    ],
+    "sponsors": [
+      "Rare-disease umbrella foundation D (synthetic)",
+      "Gene-therapy developer A (synthetic)",
+      "Coalition partner in-kind support (synthetic)"
+    ],
+    "sponsorship_liaison": "[designate before sponsor outreach] (synthetic example)"
+  },
+  "funding": {
+    "plan": {
+      "budget_tier": "comprehensive",
+      "budget_total_range": [
+        39000,
+        111000
+      ],
+      "in_house_share": 0.15,
+      "external_share": 0.85,
+      "external_to_raise_range": [
+        33150,
+        94350
+      ],
+      "target_n_sponsors": [
+        3,
+        6
+      ],
+      "posture": "External funding carries most of an in-person, multi-partner meeting (the ~$80k disclosed-example scale). Spread the ask across several sponsors and foundations/grants; formalize independence in writing up front.",
+      "channel_mix": [
+        "Industry - disease-area developer",
+        "Industry - platform / dx / device",
+        "Disease-focused foundation",
+        "Government / public grant",
+        "Community / individual giving",
+        "In-kind / partner contribution"
+      ],
+      "budget_source": "profile['budget'] (from elpfdd-plan-budget)",
+      "caveat": "SYNTHETIC / ILLUSTRATIVE. Prospect names are fictional placeholders (e.g. \"Gene-therapy developer A (synthetic)\") - do NOT read any real company as an MDS sponsor. Funding-share ratios are planning heuristics, not sourced figures; only the ~$80,000 whole-meeting scale is anchored to a disclosed real example (a Phelan-McDermid EL-PFDD, per its sponsor CureSHANK). Not financial or legal advice - consult a grants advisor / counsel before soliciting or accepting funds. Not FDA-endorsed. See SESSION_LEDGER.md."
+    },
+    "prospect_categories": [
+      "Industry - disease-area developer",
+      "Industry - platform / dx / device",
+      "Disease-focused foundation",
+      "Cross-rare-disease nonprofit",
+      "Government / public grant",
+      "Community / individual giving",
+      "In-kind / partner contribution"
+    ],
+    "prospect_map": "mds_prospect_map_SYNTHETIC.csv",
+    "independence_policy": "mds_independence_policy_SYNTHETIC.md",
+    "provenance": "SYNTHETIC prospect types (not real companies); funding-share ratios are planning heuristics; independence policy grounded in a disclosed EL-PFDD (verified 2026-07-24). Not financial or legal advice. Not FDA-endorsed. See SESSION_LEDGER.md."
+  }
+}

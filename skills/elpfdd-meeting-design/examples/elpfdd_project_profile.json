@@ -1,0 +1,279 @@
+{
+  "org": {
+    "name": "Meridian Alliance",
+    "disease": "Meridian Syndrome (MDS)",
+    "coalition_partners": [
+      "MDS Family Foundation"
+    ],
+    "maturity": "small-but-mighty"
+  },
+  "lifecycle_stage": "build_out",
+  "meeting": {
+    "format": "hybrid",
+    "topics": [
+      "Most significant symptoms & daily-life impacts",
+      "Treatment approaches & treatment preferences"
+    ],
+    "moderator": null,
+    "polling_questions": [
+      {
+        "id": "P1",
+        "question": "Which symptom has the GREATEST impact on daily life?",
+        "options": [
+          "Muscle weakness / loss of strength",
+          "Fatigue / low energy",
+          "Pain / cramping",
+          "Mobility loss / falls",
+          "Swallowing / feeding difficulty",
+          "Breathing / respiratory problems",
+          "Speech / communication difficulty",
+          "Other symptom"
+        ],
+        "poll_type": "single_select",
+        "codebook_topic": "symptoms",
+        "fda_topic": "topic1"
+      },
+      {
+        "id": "P2",
+        "question": "Which symptoms do you (or your loved one) experience? (select all that apply)",
+        "options": [
+          "Muscle weakness / loss of strength",
+          "Fatigue / low energy",
+          "Pain / cramping",
+          "Mobility loss / falls",
+          "Swallowing / feeding difficulty",
+          "Breathing / respiratory problems",
+          "Speech / communication difficulty",
+          "Other symptom"
+        ],
+        "poll_type": "multi_select",
+        "codebook_topic": "symptoms",
+        "fda_topic": "topic1"
+      },
+      {
+        "id": "P3",
+        "question": "Which area of daily life is MOST affected by the condition?",
+        "options": [
+          "Daily activities / self-care / independence",
+          "Work / school / income",
+          "Social isolation / relationships",
+          "Mental / emotional health",
+          "Caregiver / family burden",
+          "Sleep disruption",
+          "Financial / out-of-pocket cost"
+        ],
+        "poll_type": "single_select",
+        "codebook_topic": "daily_life_impacts",
+        "fda_topic": "topic1"
+      },
+      {
+        "id": "P4",
+        "question": "How much does the condition limit your usual daily activities?",
+        "options": [
+          "Not at all",
+          "A little",
+          "A moderate amount",
+          "A lot",
+          "Completely"
+        ],
+        "poll_type": "likert",
+        "codebook_topic": "daily_life_impacts",
+        "fda_topic": "topic1"
+      },
+      {
+        "id": "P5",
+        "question": "What best describes your current treatment situation?",
+        "options": [
+          "No approved / effective treatment available",
+          "Managing side effects / tolerability",
+          "Facing access barriers (travel, insurance, specialist)",
+          "Supportive / symptomatic care only",
+          "In or completed a clinical trial",
+          "Experienced a long diagnostic delay"
+        ],
+        "poll_type": "single_select",
+        "codebook_topic": "treatment_experiences",
+        "fda_topic": "topic2"
+      },
+      {
+        "id": "P6",
+        "question": "How satisfied are you with your current treatment options?",
+        "options": [
+          "Very dissatisfied",
+          "Dissatisfied",
+          "Neutral",
+          "Satisfied",
+          "Very satisfied"
+        ],
+        "poll_type": "likert",
+        "codebook_topic": "treatment_experiences",
+        "fda_topic": "topic2"
+      },
+      {
+        "id": "P7",
+        "question": "Which unmet need matters MOST to you?",
+        "options": [
+          "Disease-modifying / progression-slowing therapy",
+          "Better symptom relief",
+          "Access / affordability / earlier diagnosis",
+          "Psychosocial / caregiver support",
+          "Evidence-based options"
+        ],
+        "poll_type": "single_select",
+        "codebook_topic": "unmet_needs",
+        "fda_topic": "topic2"
+      },
+      {
+        "id": "P8",
+        "question": "What outcome would you VALUE most from a new treatment?",
+        "options": [
+          "Slowing progression",
+          "Maintaining function / independence",
+          "Symptom / pain relief",
+          "Oral / at-home administration",
+          "Other"
+        ],
+        "poll_type": "single_select",
+        "codebook_topic": "treatment_preferences",
+        "fda_topic": "topic2"
+      },
+      {
+        "id": "P9",
+        "question": "How much added risk or side-effect burden would you accept for meaningful benefit?",
+        "options": [
+          "None",
+          "A little",
+          "A moderate amount",
+          "A lot"
+        ],
+        "poll_type": "likert",
+        "codebook_topic": "treatment_preferences",
+        "fda_topic": "topic2"
+      },
+      {
+        "id": "P10",
+        "question": "Would you be willing to join a clinical trial?",
+        "options": [
+          "Yes",
+          "Maybe / need more information",
+          "No"
+        ],
+        "poll_type": "single_select",
+        "codebook_topic": "treatment_preferences",
+        "fda_topic": "topic2"
+      }
+    ],
+    "agenda": {
+      "format": "hybrid",
+      "total_minutes": 160,
+      "topics": {
+        "topic1": "Most significant symptoms & daily-life impacts",
+        "topic2": "Treatment approaches & treatment preferences"
+      },
+      "segments": [
+        {
+          "minutes": 10,
+          "item": "Welcome & purpose of the meeting",
+          "lead": "Host-org leader",
+          "block": "open"
+        },
+        {
+          "minutes": 10,
+          "item": "What is PFDD, how your input will be used; consent & recording notice",
+          "lead": "Host / FDA liaison (if attending)",
+          "block": "open"
+        },
+        {
+          "minutes": 5,
+          "item": "How to participate today (live polls, chat, call-in / open-mic, written comments)",
+          "lead": "Moderator",
+          "block": "open"
+        },
+        {
+          "minutes": 30,
+          "item": "Topic 1 panel - patient & caregiver testimonials (symptoms & daily-life impacts)",
+          "lead": "Moderator + panelists",
+          "block": "topic1"
+        },
+        {
+          "minutes": 15,
+          "item": "Topic 1 facilitated discussion + live polls",
+          "lead": "Moderator",
+          "block": "topic1"
+        },
+        {
+          "minutes": 10,
+          "item": "Topic 1 call-in / open-mic + chat comments",
+          "lead": "Moderator",
+          "block": "topic1"
+        },
+        {
+          "minutes": 10,
+          "item": "Break",
+          "lead": "-",
+          "block": "break"
+        },
+        {
+          "minutes": 30,
+          "item": "Topic 2 panel - patient & caregiver testimonials (treatment approaches & preferences)",
+          "lead": "Moderator + panelists",
+          "block": "topic2"
+        },
+        {
+          "minutes": 15,
+          "item": "Topic 2 facilitated discussion + live polls",
+          "lead": "Moderator",
+          "block": "topic2"
+        },
+        {
+          "minutes": 10,
+          "item": "Topic 2 call-in / open-mic + chat comments",
+          "lead": "Moderator",
+          "block": "topic2"
+        },
+        {
+          "minutes": 10,
+          "item": "Synthesis, next steps, how to submit written comments & to the docket",
+          "lead": "Host-org leader",
+          "block": "close"
+        },
+        {
+          "minutes": 5,
+          "item": "Closing & thank-you",
+          "lead": "Host-org leader",
+          "block": "close"
+        }
+      ],
+      "logistics_notes": [
+        "Stream the in-person meeting; single moderator bridges room + online so remote voices are equal.",
+        "Two comment channels merged into one queue: in-room mic and online raise-hand/chat/dial-in.",
+        "Written comments: paper cards (in-room) + online form + docket, all logged to one sheet.",
+        "Duplicate captioning (on-site screen + streamed captions); rehearse the room-to-stream handoff."
+      ]
+    },
+    "discussion_questions": {
+      "topic1": [
+        "Which symptoms have the most significant impact on daily life for you (or your loved one)?",
+        "Of those, which are most bothersome, and how do they change over the course of a typical day?",
+        "How have your symptoms and their impact changed over time as the condition has progressed?",
+        "What activities that matter to you are limited or prevented by the condition?",
+        "How does the condition affect your family, work or school, and your ability to care for yourself?",
+        "Are there symptoms or daily-life impacts we have not yet captured that we should hear about?"
+      ],
+      "topic2": [
+        "What are you currently doing to treat or manage the condition, including non-drug approaches?",
+        "How well do your current treatments address the symptoms that matter most to you?",
+        "What are the biggest downsides, burdens, or side effects of your current treatments?",
+        "If a new treatment were available, what would it need to do for you to consider it worthwhile?",
+        "What benefits would you look for, and what risks or trade-offs would you be willing to accept?",
+        "What matters most in HOW a treatment is taken (e.g., pill vs. infusion, at home vs. clinic)?"
+      ]
+    }
+  },
+  "outputs": {
+    "meeting_design_kit": {
+      "kit_md": "mds_meeting_design_kit.md",
+      "polling_questions_csv": "mds_polling_questions.csv"
+    }
+  }
+}

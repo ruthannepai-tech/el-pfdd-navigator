@@ -1,0 +1,131 @@
+{
+  "org": {
+    "name": "Meridian Alliance",
+    "disease": "Meridian Syndrome (MDS)",
+    "coalition_partners": [
+      "MDS Family Foundation"
+    ],
+    "maturity": "small_but_mighty"
+  },
+  "lifecycle_stage": "build_out",
+  "loi": {
+    "status": "drafting",
+    "submitted_date": null,
+    "fda_liaison": null,
+    "fda_acceptance_date": null,
+    "meeting_date_target": "2027-06-15",
+    "fda_email": "patientfocused@fda.hhs.gov"
+  },
+  "meeting": {
+    "format": "hybrid",
+    "folded_into_existing_meeting": false,
+    "topics": [
+      "Most significant symptoms & daily-life impacts",
+      "Treatment approaches & preferences"
+    ],
+    "moderator": null,
+    "polling_questions": []
+  },
+  "budget": {
+    "tier": "standard",
+    "total_estimate": [
+      10500,
+      48000
+    ],
+    "sponsors": [],
+    "sponsorship_liaison": null
+  },
+  "data": {
+    "survey": null,
+    "transcript": null,
+    "polls": null,
+    "docket_comments": null,
+    "testimonials": null
+  },
+  "outputs": {
+    "vop_report": null,
+    "docket_submission": null,
+    "publication": null,
+    "plan_timeline": {
+      "meeting_date": "2027-06-15",
+      "loi_date": "2026-06-15",
+      "acceptance_date": "2026-09-15",
+      "acceptance_estimated": true,
+      "milestones": [
+        {
+          "label": "LOI submitted to FDA",
+          "target_date": "2026-06-15",
+          "anchor": "meeting"
+        },
+        {
+          "label": "FDA accepts meeting & liaison assigned (build-out begins)",
+          "target_date": "2026-09-15",
+          "anchor": "acceptance"
+        },
+        {
+          "label": "Story collection underway",
+          "target_date": "2026-09-15",
+          "anchor": "acceptance"
+        },
+        {
+          "label": "Sponsors secured",
+          "target_date": "2026-12-15",
+          "anchor": "meeting"
+        },
+        {
+          "label": "Location & event plan set",
+          "target_date": "2027-01-15",
+          "anchor": "meeting"
+        },
+        {
+          "label": "Pre-meeting survey fielded",
+          "target_date": "2027-02-15",
+          "anchor": "meeting"
+        },
+        {
+          "label": "Speaker story-telling coaching done",
+          "target_date": "2027-02-15",
+          "anchor": "meeting"
+        },
+        {
+          "label": "Agenda & polling locked",
+          "target_date": "2027-04-15",
+          "anchor": "meeting"
+        },
+        {
+          "label": "AV / tech rehearsal complete",
+          "target_date": "2027-05-15",
+          "anchor": "meeting"
+        },
+        {
+          "label": "Speakers confirmed",
+          "target_date": "2027-05-15",
+          "anchor": "meeting"
+        },
+        {
+          "label": "EL-PFDD meeting held",
+          "target_date": "2027-06-15",
+          "anchor": "meeting"
+        },
+        {
+          "label": "VOP report filed to docket",
+          "target_date": "2027-10-15",
+          "anchor": "meeting"
+        }
+      ]
+    },
+    "loi_draft": {
+      "draft_path": "elpfdd_loi_draft_MDS.md",
+      "checklist_path": "elpfdd_loi_submission_checklist_MDS.md",
+      "ai_drafted": true,
+      "human_reviewed": false,
+      "not_fda_endorsed": true
+    }
+  },
+  "assumptions": [
+    "Meridian Syndrome (MDS), Meridian Alliance, MDS Family Foundation are SYNTHETIC/FICTIONAL \u2014 illustrative only, not real patient data.",
+    "~2,000 US patients is an invented figure for the worked example.",
+    "FDA acceptance date unknown at planning time \u2014 estimated ~3 months after the LOI; re-plan once FDA responds."
+  ],
+  "open_items": []
+}

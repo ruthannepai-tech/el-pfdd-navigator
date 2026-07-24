@@ -1,0 +1,63 @@
+respondent_id,role,most_burdensome_symptom,daily_impact_severity_1to5,top_treatment_priority,route_of_administration_preference,willing_to_join_trial
+R001,patient,Fatigue,4,Improve function/independence,Infusion at a center,Yes
+R002,caregiver,Muscle weakness,4,Reduce daily symptoms,Infusion at a center,Maybe
+R003,caregiver,Swallowing difficulty,4,Improve function/independence,Oral at home,Maybe
+R004,patient,Muscle weakness,3,Reduce daily symptoms,Infusion at a center,No
+R005,patient,Muscle weakness,4,Reduce daily symptoms,Infusion at a center,Yes
+R006,caregiver,Pain,4,Slow progression,Oral at home,Maybe
+R007,patient,Breathing problems,5,Reduce daily symptoms,Injection at home,Yes
+R008,patient,Muscle weakness,3,Improve function/independence,Oral at home,Yes
+R009,caregiver,Breathing problems,2,Improve function/independence,Oral at home,Maybe
+R010,caregiver,Muscle weakness,4,Improve function/independence,Injection at home,Yes
+R011,patient,Muscle weakness,5,Reduce daily symptoms,Oral at home,Yes
+R012,caregiver,Muscle weakness,5,Cure,Injection at home,Yes
+R013,caregiver,Fatigue,5,Slow progression,Injection at home,Yes
+R014,patient,Swallowing difficulty,2,Improve function/independence,Infusion at a center,Yes
+R015,patient,Pain,5,Reduce daily symptoms,Oral at home,Maybe
+R016,caregiver,Breathing problems,5,Slow progression,Oral at home,No
+R017,caregiver,Muscle weakness,3,Improve function/independence,Infusion at a center,Yes
+R018,caregiver,Fatigue,4,Reduce daily symptoms,Infusion at a center,Yes
+R019,caregiver,Muscle weakness,2,Reduce daily symptoms,Infusion at a center,Maybe
+R020,caregiver,Mobility loss,5,Improve function/independence,Injection at home,Yes
+R021,caregiver,Mobility loss,5,Slow progression,Injection at home,Yes
+R022,patient,Fatigue,5,Improve function/independence,Oral at home,Yes
+R023,caregiver,Fatigue,5,Reduce daily symptoms,Oral at home,Yes
+R024,caregiver,Fatigue,3,Reduce daily symptoms,Oral at home,Yes
+R025,patient,Swallowing difficulty,5,Reduce daily symptoms,Injection at home,Maybe
+R026,caregiver,Muscle weakness,3,Slow progression,Oral at home,Maybe
+R027,patient,Muscle weakness,3,Reduce daily symptoms,Injection at home,Maybe
+R028,caregiver,Fatigue,4,Improve function/independence,Oral at home,No
+R029,caregiver,Muscle weakness,4,Slow progression,Oral at home,Yes
+R030,patient,Breathing problems,3,Slow progression,Infusion at a center,Maybe
+R031,caregiver,Swallowing difficulty,4,Slow progression,Oral at home,Yes
+R032,patient,Pain,4,Reduce daily symptoms,Oral at home,Yes
+R033,patient,Swallowing difficulty,3,Cure,Oral at home,No
+R034,caregiver,Swallowing difficulty,4,Slow progression,Infusion at a center,Maybe
+R035,patient,Swallowing difficulty,4,Cure,Oral at home,No
+R036,patient,Mobility loss,5,Reduce daily symptoms,Oral at home,Maybe
+R037,caregiver,Muscle weakness,3,Slow progression,Oral at home,No
+R038,patient,Pain,5,Reduce daily symptoms,Injection at home,Yes
+R039,caregiver,Muscle weakness,4,Slow progression,Oral at home,Yes
+R040,patient,Fatigue,4,Improve function/independence,Oral at home,Yes
+R041,patient,Swallowing difficulty,5,Reduce daily symptoms,Oral at home,Yes
+R042,patient,Breathing problems,4,Slow progression,Oral at home,Maybe
+R043,patient,Swallowing difficulty,3,Slow progression,Injection at home,Yes
+R044,caregiver,Muscle weakness,5,Improve function/independence,Oral at home,Maybe
+R045,caregiver,Fatigue,2,Improve function/independence,Infusion at a center,Maybe
+R046,caregiver,Muscle weakness,4,Reduce daily symptoms,Infusion at a center,Yes
+R047,patient,Mobility loss,4,Reduce daily symptoms,Infusion at a center,Maybe
+R048,patient,Muscle weakness,1,Improve function/independence,Injection at home,Yes
+R049,patient,Muscle weakness,3,Cure,Oral at home,Yes
+R050,caregiver,Fatigue,5,Slow progression,Injection at home,Maybe
+R051,caregiver,Muscle weakness,5,Slow progression,Oral at home,Maybe
+R052,caregiver,Breathing problems,4,Reduce daily symptoms,Oral at home,Yes
+R053,patient,Pain,5,Reduce daily symptoms,Oral at home,Yes
+R054,patient,Muscle weakness,5,Slow progression,Injection at home,Maybe
+R055,caregiver,Pain,3,Slow progression,Oral at home,Yes
+R056,caregiver,Muscle weakness,4,Slow progression,Oral at home,Yes
+R057,patient,Pain,4,Reduce daily symptoms,Oral at home,Yes
+R058,patient,Muscle weakness,5,Improve function/independence,Injection at home,Yes
+R059,patient,Muscle weakness,4,Improve function/independence,Oral at home,Maybe
+R060,patient,Muscle weakness,3,Slow progression,Oral at home,Yes
+R061,patient,Pain,5,Slow progression,Injection at home,No
+R062,caregiver,Pain,5,Reduce daily symptoms,Oral at home,Yes

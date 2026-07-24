@@ -1,0 +1,8 @@
+{
+  "name": "EL_PFDD_NAVIGATOR",
+  "displayName": "EL-PFDD Navigator",
+  "description": "Helps patient-led organizations plan and run an Externally-Led Patient-Focused Drug Development (EL-PFDD) meeting with the FDA — readiness, Letter of Intent, planning & budget, funding, meeting design, speaker support, patient-voice data analysis, and the Voice of the Patient report. Tiered options, never a prescription. Hands off to/from the patient-org capacity engine.",
+  "iconKey": "lightning",
+  "colorKey": "accent-main",
+  "unrestricted": true
+}

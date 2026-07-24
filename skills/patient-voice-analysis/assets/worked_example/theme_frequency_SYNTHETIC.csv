@@ -1,0 +1,30 @@
+topic,code,label,n_testimonials
+daily_life_impacts,IMP_ADL,Daily activities / self-care / independence,4
+daily_life_impacts,IMP_FAMILY,Caregiver / family burden,4
+daily_life_impacts,IMP_FINANCE,Financial / out-of-pocket cost,3
+daily_life_impacts,IMP_MENTAL,Mental / emotional health,2
+daily_life_impacts,IMP_SLEEP,Sleep disruption,2
+daily_life_impacts,IMP_SOCIAL,Social isolation / relationships,2
+daily_life_impacts,IMP_WORK,Work / school / income,2
+symptoms,SYM_WEAKNESS,Muscle weakness / loss of strength,5
+symptoms,SYM_MOBILITY,Mobility loss / falls,3
+symptoms,SYM_SWALLOW,Swallowing / feeding difficulty,3
+symptoms,SYM_FATIGUE,Fatigue / low energy,2
+symptoms,SYM_PAIN,Pain / cramping,2
+symptoms,SYM_BREATH,Breathing / respiratory problems,1
+symptoms,SYM_SPEECH,Speech / communication difficulty,1
+treatment_experiences,TXE_ACCESS,"Access barriers (travel, insurance, specialist)",4
+treatment_experiences,TXE_NONE,No approved / effective treatment available,4
+treatment_experiences,TXE_SUPPORTIVE,"Supportive / symptomatic care (PT, OT, devices)",4
+treatment_experiences,TXE_DIAGNOSIS,Diagnostic delay / odyssey,1
+treatment_experiences,TXE_SIDEFX,Side effects / tolerability problems,1
+treatment_experiences,TXE_TRIAL,Clinical-trial experience,1
+treatment_preferences,PREF_FUNCTION,Values maintaining function / independence,3
+treatment_preferences,PREF_RISK_TOLERANT,Willing to accept risk / side effects / experimental,3
+treatment_preferences,PREF_ORAL_HOME,Prefers oral / at-home administration,2
+treatment_preferences,PREF_TRIAL_WILLING,Willing to join a trial,2
+treatment_preferences,PREF_SLOW,Values slowing progression,1
+treatment_preferences,PREF_SYMPTOM,Values symptom / pain relief,1
+unmet_needs,NEED_ACCESS,Access / affordability / earlier diagnosis,2
+unmet_needs,NEED_EVIDENCE,Evidence-based options,1
+unmet_needs,NEED_SUPPORT,Psychosocial / caregiver support,1
